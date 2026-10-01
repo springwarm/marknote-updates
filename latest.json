@@ -1,7 +1,7 @@
 {
   "version": "0.1.68",
-  "notes": "剪藏图片本地化；管家 read_urls 本轮看图",
-  "pub_date": "2026-09-23T10:21:23.153Z",
+  "notes": "CI windows-x86_64 only (merge 0.1.68)",
+  "pub_date": "2026-10-01T18:52:43.375Z",
   "mandatory": false,
   "rolloutPct": 100,
   "platforms": {
@@ -12,6 +12,10 @@
     "darwin-aarch64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzVBTWxUQ1VWMXJWb3pxamREUkk3VHEvaDVGbHBJUmt4aEtqRnZhTERyZ1NxWVpMa290WjIydmwzb1hDdTNNYW9ncWRDWmdxcUNSaCtBWmpueVE0bmdkbDN2MDIyOFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwMTUyMzMyCWZpbGU6TWFya05vdGUuYXBwLnRhci5negpYcEE2ZFJiV2tzZ0JtMTVwNjMxTmZnSXVPL0x4bXV2Q0VtMlV5VDc0ZG5ZWVJIajBlY3A3cmxxM0JnRzUrdyt5TEdWSlliTTNTckRTbjlqK2pzeGVDUT09Cg==",
       "url": "https://github.com/springwarm/marknote-updates/releases/download/v0.1.68/MarkNote-0.1.68-darwin-aarch64.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzVBTWxUQ1VWMWdhMGNOWHRkMjI3eDNlZjg5N0hvU2RRZ296VTFSTS9DTmxkZWEvaE00b2tNVTZ3MGlkMXNqRldEcTlwaU4wUHZTZGhyY1pEaTUxUzFqczJ1VUs4NVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwODgwNTUwCWZpbGU6TWFya05vdGVfMC4xLjY4X3g2NC1zZXR1cC5leGUKV1kySkc2UWNQaUw1Ly9MR1Jodm9FOTUydnBDVVRmd0JSTS9lRFhGY1JLK2JqWFlFVkJUdjZHM0tBMzg1R0t3T2syTVB2MytPa21nd3ovN1B6U0J3Qnc9PQo=",
+      "url": "https://github.com/springwarm/marknote-updates/releases/download/v0.1.68/MarkNote-0.1.68-windows-x86_64-setup.exe"
     }
   },
   "downloads": {
@@ -24,6 +28,11 @@
       "url": "https://github.com/springwarm/marknote-updates/releases/download/v0.1.68/MarkNote-0.1.68-darwin-aarch64.dmg",
       "label": "macOS (Apple Silicon)",
       "format": "dmg"
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/springwarm/marknote-updates/releases/download/v0.1.68/MarkNote-0.1.68-windows-x86_64-setup.exe",
+      "label": "Windows (x64)",
+      "format": "exe"
     }
   }
 }
