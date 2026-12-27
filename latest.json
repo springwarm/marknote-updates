@@ -1,38 +1,29 @@
 {
-  "version": "0.1.68",
-  "notes": "CI windows-x86_64 only (merge 0.1.68)",
-  "pub_date": "2026-10-01T18:52:43.375Z",
+  "version": "0.1.69",
+  "notes": "在微信复制文章链接，回到 MarkNote 的「全部笔记」点「粘贴剪藏」。遇到验证页或无法提取正文时，可以保留链接、补摘录、记想法。\n\n电脑同步后，点「从剪藏续写」，选择原稿、笔记和维基材料。AI 只读取勾选的文字。预览可以修改或撤销，保存后可将选段整理为带出处的维基概念。\n\n本次提供 Android ARM64 和搭载 Apple 芯片的 Mac 版本。",
+  "pub_date": "2026-12-27T06:18:35.476Z",
   "mandatory": false,
   "rolloutPct": 100,
   "platforms": {
     "android-universal": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzVBTWxUQ1VWMXVrYUtKc2JxYVh3OWZxTkhrUUhndkxJT01NZkx6VGhsWDlqOHNQekRwWFdpWHNMYUNQQlVlL0IwZWd4ZnY0anlPbUI0WEs4Qkp1cDlCMjVKanlNT1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwMTU4MzUzCWZpbGU6TWFya05vdGUtMC4xLjY4LWFuZHJvaWQtdW5pdmVyc2FsLmFwawo3YU5tYmxmdjRCaEpQUzMzTWZ5bFdVcWJUUWJsbEp5SkRvSXQySmttVmxoMUdCdXlobFo0YlorbkxLUDkwS2J3UVJQVWlGNFZRamMwbkNNKytOWHpDQT09Cg==",
-      "url": "https://gitee.com/windflytop/marknote-updates/releases/download/v0.1.68/MarkNote-0.1.68-android-universal.apk"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzVBTWxUQ1VWMXJBRm5EeEtxVXpyTmxibGVTR3M0Q0U1dTNGWGRJV3A3cVZZUkxtdmpLVXVsY2FjZHp5c3NPSWpwT1NJWHpsdGppQ20xcmlyVHc0MFdCTUdPLzhlZXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzUyMzEyCWZpbGU6TWFya05vdGUtMC4xLjY5LWFuZHJvaWQtdW5pdmVyc2FsLmFwawp5UHBLQjlYbklPSVhBZ3BmM0M1bTBMNlpYWEhqbWd1UWtISDFtemJSbi8ybE9PMll5MXVTUHExQXN3aFhpM2lvcGtHQWdEUElQN1FGcVlDcXA5L1BCdz09Cg==",
+      "url": "https://gitee.com/windflytop/marknote-updates/releases/download/v0.1.69/MarkNote-0.1.69-android-universal.apk"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzVBTWxUQ1VWMXJWb3pxamREUkk3VHEvaDVGbHBJUmt4aEtqRnZhTERyZ1NxWVpMa290WjIydmwzb1hDdTNNYW9ncWRDWmdxcUNSaCtBWmpueVE0bmdkbDN2MDIyOFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwMTUyMzMyCWZpbGU6TWFya05vdGUuYXBwLnRhci5negpYcEE2ZFJiV2tzZ0JtMTVwNjMxTmZnSXVPL0x4bXV2Q0VtMlV5VDc0ZG5ZWVJIajBlY3A3cmxxM0JnRzUrdyt5TEdWSlliTTNTckRTbjlqK2pzeGVDUT09Cg==",
-      "url": "https://github.com/springwarm/marknote-updates/releases/download/v0.1.68/MarkNote-0.1.68-darwin-aarch64.app.tar.gz"
-    },
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzVBTWxUQ1VWMWdhMGNOWHRkMjI3eDNlZjg5N0hvU2RRZ296VTFSTS9DTmxkZWEvaE00b2tNVTZ3MGlkMXNqRldEcTlwaU4wUHZTZGhyY1pEaTUxUzFqczJ1VUs4NVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwODgwNTUwCWZpbGU6TWFya05vdGVfMC4xLjY4X3g2NC1zZXR1cC5leGUKV1kySkc2UWNQaUw1Ly9MR1Jodm9FOTUydnBDVVRmd0JSTS9lRFhGY1JLK2JqWFlFVkJUdjZHM0tBMzg1R0t3T2syTVB2MytPa21nd3ovN1B6U0J3Qnc9PQo=",
-      "url": "https://github.com/springwarm/marknote-updates/releases/download/v0.1.68/MarkNote-0.1.68-windows-x86_64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzVBTWxUQ1VWMWw4V3lydEpQWjZDTVFmN3VCMERjRE9iNDk4b1daOGlxY3BpVFRzaENKZmpnNTRqQnF1NnE5N3hkamZBQjhaT3VnV2hKZERhT3hQY0JHUVJvazZ0UXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzUxMTU0CWZpbGU6TWFya05vdGUtMC4xLjY5LWRhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oKb0txb1AyZkJEUnBnZG5rQmE5SDdnbitub3hBdzlWQXlLeGZCT1NhUThCQk1mQWJDZGppWSsxdDdEVXhTbDBCZ2FjcEF2aFVPYmVSWG9tY1JPQmxLRHc9PQo=",
+      "url": "https://github.com/springwarm/marknote-updates/releases/download/v0.1.69/MarkNote-0.1.69-darwin-aarch64.app.tar.gz"
     }
   },
   "downloads": {
     "android-universal": {
-      "url": "https://gitee.com/windflytop/marknote-updates/releases/download/v0.1.68/MarkNote-0.1.68-android-universal.apk",
+      "url": "https://gitee.com/windflytop/marknote-updates/releases/download/v0.1.69/MarkNote-0.1.69-android-universal.apk",
       "label": "Android",
       "format": "apk"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/springwarm/marknote-updates/releases/download/v0.1.68/MarkNote-0.1.68-darwin-aarch64.dmg",
+      "url": "https://github.com/springwarm/marknote-updates/releases/download/v0.1.69/MarkNote-0.1.69-darwin-aarch64.dmg",
       "label": "macOS (Apple Silicon)",
       "format": "dmg"
-    },
-    "windows-x86_64": {
-      "url": "https://github.com/springwarm/marknote-updates/releases/download/v0.1.68/MarkNote-0.1.68-windows-x86_64-setup.exe",
-      "label": "Windows (x64)",
-      "format": "exe"
     }
   }
 }
