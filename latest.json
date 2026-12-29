@@ -1,27 +1,18 @@
 {
-  "version": "0.1.73",
-  "notes": "安卓从微信等应用分享链接时，先在本机保存剪藏任务，再在后台提取正文和图片。GitHub 连接慢时也能继续剪藏，可查看处理进度和重试失败的任务。\n\nMac 上的外部 Agent 支持 MCP 2026-07-28，新增全文检索、关联笔记、附件读取、局部修改和批量整理。追加内容时需指定笔记路径，整篇替换和局部修改前请先读取最新版本。\n\n适用于搭载 Apple 芯片的 Mac 和 ARM64 安卓设备。",
-  "pub_date": "2026-12-29T06:39:29.431Z",
+  "version": "0.1.74",
+  "notes": "支持剪藏微信公众号图文/小绿书（item_show_type=8）的正文、话题与全部高清配图，移动端与桌面端均可直接提取并本地化图片。\n\n同步鉴权报错细分为 Token 过期/无效（HTTP 401）与仓库权限不足（HTTP 403），便于快速定位原因。\n\n适用于搭载 Apple 芯片的 Mac 和 ARM64 安卓设备。",
+  "pub_date": "2026-12-29T18:26:09.748Z",
   "mandatory": false,
   "rolloutPct": 100,
   "platforms": {
-    "android-universal": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzVBTWxUQ1VWMW16dzJNK3lnczRLdWg1ZXFKVjV6K3YwMkNEZ0RjNnNZRzZvY0EyaTdwZ0loTy94cFVPQlIrV3duOWx2dkVTVklpNjFWY05zK0tMOGVvRVJRMGIrb1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI2MzU3CWZpbGU6TWFya05vdGUtMC4xLjczLWFuZHJvaWQtdW5pdmVyc2FsLmFwawpXOFIwTUNPM2pZbGovQnNkc1hmZU5Pa2grODBkMHdMajBqL3I3a2pQbzVhM1M3bHM3OUMyNWhnREQ1bmU3Q1RDTnFnMTVxRUVXT01OR2prbERRN0lBUT09Cg==",
-      "url": "https://gitee.com/windflytop/marknote-updates/releases/download/v0.1.73/MarkNote-0.1.73-android-universal.apk"
-    },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzVBTWxUQ1VWMWlua29UY293eGZTM21NZUgrUG8wRVBGVllSditIZXRSWjgrckFNNk5lWS9HK1dMVTExem52bEJtcFArbzJBN2k5d2lpeVB4a1o0NE9VWU9FVEdIRFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI2MjY0CWZpbGU6TWFya05vdGUtMC4xLjczLWRhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oKMEp6eThQaFNIL2crTEE2THpqdnJqcVFvb1NoK1Z3ZWJRUldVdVpBdGd3NU1nZ08vRHZzdG9PQk1LTjhZOTZoLzhTVWo4cXpEbWJLczdVVUl4SEdnRHc9PQo=",
-      "url": "https://github.com/springwarm/marknote-updates/releases/download/v0.1.73/MarkNote-0.1.73-darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzVBTWxUQ1VWMWxhandkbnMycys3WDU5bUJQekxnSG9BaVhmOEttSlRTK1F0TVcrVEwwVXh5U09hOXoxVWtaUGE3OVRCcittZS85OEkvdUF0Q2c2Uk1FbU5IYjV3WndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY3NTgwCWZpbGU6TWFya05vdGUuYXBwLnRhci5nego1dzhIK3ljRVovR2lwVTdVak14UXVDSGJFRXpPTlRMazBLTDd3WlZyYmlNdFNBR3loaUV4a1JjRkN4YnVQNGJPNzk2TWg4YTl3ZXFockNyejAxZTNDdz09Cg==",
+      "url": "https://github.com/springwarm/marknote-updates/releases/download/v0.1.74/MarkNote-0.1.74-darwin-aarch64.app.tar.gz"
     }
   },
   "downloads": {
-    "android-universal": {
-      "url": "https://gitee.com/windflytop/marknote-updates/releases/download/v0.1.73/MarkNote-0.1.73-android-universal.apk",
-      "label": "Android",
-      "format": "apk"
-    },
     "darwin-aarch64": {
-      "url": "https://github.com/springwarm/marknote-updates/releases/download/v0.1.73/MarkNote-0.1.73-darwin-aarch64.dmg",
+      "url": "https://github.com/springwarm/marknote-updates/releases/download/v0.1.74/MarkNote-0.1.74-darwin-aarch64.dmg",
       "label": "macOS (Apple Silicon)",
       "format": "dmg"
     }
