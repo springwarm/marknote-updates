@@ -1,27 +1,27 @@
 {
-  "version": "0.1.71",
-  "notes": "手机剪藏的长标题随正文滚动，来源、选段和想法集中在标题下。只保存了链接时，可以直接补摘录或重试。账号和工作区的管理操作收进各自的更多菜单。\n\n剪藏支持知乎回答与专栏，保留正文图片和文内索引。手机未取到公开正文时，Mac 可在同步后补回原笔记。请在 Mac「设置 → 同步」中开启「自动补全手机剪藏」和「允许网页渲染」。网页渲染默认关闭，仅对受信网站生效。\n\n适用于 Android ARM64 和搭载 Apple 芯片的 Mac。",
-  "pub_date": "2026-12-27T08:29:01.576Z",
+  "version": "0.1.73",
+  "notes": "安卓从微信等应用分享链接时，先在本机保存剪藏任务，再在后台提取正文和图片。GitHub 连接慢时也能继续剪藏，可查看处理进度和重试失败的任务。\n\nMac 上的外部 Agent 支持 MCP 2026-07-28，新增全文检索、关联笔记、附件读取、局部修改和批量整理。追加内容时需指定笔记路径，整篇替换和局部修改前请先读取最新版本。\n\n适用于搭载 Apple 芯片的 Mac 和 ARM64 安卓设备。",
+  "pub_date": "2026-12-29T06:39:29.431Z",
   "mandatory": false,
   "rolloutPct": 100,
   "platforms": {
     "android-universal": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzVBTWxUQ1VWMW94TlRicndvVllBK0k0b0F5ZHg0MTNBRk9oQkhZeW5ZSGMzendpQkU3SGNiUHRha1FBbHFiOGxaNGlwdS9ERHdlUVlxTTgzaXJHZnE2NmJNN0M3OEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzYwMDE5CWZpbGU6TWFya05vdGUtMC4xLjcxLWFuZHJvaWQtdW5pdmVyc2FsLmFwawpEeW5LcDF0Mk1oZWxMSUhnUnk1NjJkSmFTeWlkeFJpUU9vbmlVTEhDd1liNWdoeWJEVDhuL0hmMjZzTDJXVkxWbzcxZ0lpcktmV3U1eXhyTVcreEFCdz09Cg==",
-      "url": "https://gitee.com/windflytop/marknote-updates/releases/download/v0.1.71/MarkNote-0.1.71-android-universal.apk"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzVBTWxUQ1VWMW16dzJNK3lnczRLdWg1ZXFKVjV6K3YwMkNEZ0RjNnNZRzZvY0EyaTdwZ0loTy94cFVPQlIrV3duOWx2dkVTVklpNjFWY05zK0tMOGVvRVJRMGIrb1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI2MzU3CWZpbGU6TWFya05vdGUtMC4xLjczLWFuZHJvaWQtdW5pdmVyc2FsLmFwawpXOFIwTUNPM2pZbGovQnNkc1hmZU5Pa2grODBkMHdMajBqL3I3a2pQbzVhM1M3bHM3OUMyNWhnREQ1bmU3Q1RDTnFnMTVxRUVXT01OR2prbERRN0lBUT09Cg==",
+      "url": "https://gitee.com/windflytop/marknote-updates/releases/download/v0.1.73/MarkNote-0.1.73-android-universal.apk"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzVBTWxUQ1VWMXNwRTlRVWJUak1JaU12ZjFJZ3F3aFdwNXN2TUtHa0kyaFI2ZE5sdk5ZRXNhM0EvMlFIZERJUHNjbkZmQm4yYk5QWDFYcXdYNFdIRUtBKzJCQTh5MXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzYwMTIyCWZpbGU6TWFya05vdGUtMC4xLjcxLWRhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oKY1pCbWFqSjNkeXBrVUQ1M0Y4VUQ5UnI2QTllaGQxckFvVXpUbHpVUTVaZUJLR1I4R25XVGNkcmtiQ004bEdFRHJnYTZJSzl1ckRLZmpsRmFHTEhBQkE9PQo=",
-      "url": "https://github.com/springwarm/marknote-updates/releases/download/v0.1.71/MarkNote-0.1.71-darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzVBTWxUQ1VWMWlua29UY293eGZTM21NZUgrUG8wRVBGVllSditIZXRSWjgrckFNNk5lWS9HK1dMVTExem52bEJtcFArbzJBN2k5d2lpeVB4a1o0NE9VWU9FVEdIRFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI2MjY0CWZpbGU6TWFya05vdGUtMC4xLjczLWRhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oKMEp6eThQaFNIL2crTEE2THpqdnJqcVFvb1NoK1Z3ZWJRUldVdVpBdGd3NU1nZ08vRHZzdG9PQk1LTjhZOTZoLzhTVWo4cXpEbWJLczdVVUl4SEdnRHc9PQo=",
+      "url": "https://github.com/springwarm/marknote-updates/releases/download/v0.1.73/MarkNote-0.1.73-darwin-aarch64.app.tar.gz"
     }
   },
   "downloads": {
     "android-universal": {
-      "url": "https://gitee.com/windflytop/marknote-updates/releases/download/v0.1.71/MarkNote-0.1.71-android-universal.apk",
+      "url": "https://gitee.com/windflytop/marknote-updates/releases/download/v0.1.73/MarkNote-0.1.73-android-universal.apk",
       "label": "Android",
       "format": "apk"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/springwarm/marknote-updates/releases/download/v0.1.71/MarkNote-0.1.71-darwin-aarch64.dmg",
+      "url": "https://github.com/springwarm/marknote-updates/releases/download/v0.1.73/MarkNote-0.1.73-darwin-aarch64.dmg",
       "label": "macOS (Apple Silicon)",
       "format": "dmg"
     }
