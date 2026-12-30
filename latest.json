@@ -11,7 +11,7 @@
     },
     "android-universal": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzVBTWxUQ1VWMW5yWmE1NzV6WWw1cDdnWG94cDliYVd5WGVaY3VaUHJQZGN5WWF3dUR4Zm1LNXg4NlRnbkloSEo2bEVHcENQUWUwdmt2UnZFc0N2YlhPOEptdG5RRUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk0MjIzCWZpbGU6TWFya05vdGUtMC4xLjc1LWFuZHJvaWQtdW5pdmVyc2FsLmFwawpoek1hSGI1WUVtcDFJZXFqell0ZXg3emg2Uk9TRm14YWlKd0V5S0c0aWJ6SmI4TFhVMDV3S1JrQzZva0tUNzlmMmdFeCtGV1F2NHFYSWU4QmdlNUNDUT09Cg==",
-      "url": "https://github.com/springwarm/marknote-updates/releases/download/v0.1.75/MarkNote-0.1.75-android-universal.apk"
+      "url": "https://gitee.com/windflytop/marknote-updates/releases/download/v0.1.75/MarkNote-0.1.75-android-universal.apk"
     }
   },
   "downloads": {
@@ -21,7 +21,7 @@
       "format": "dmg"
     },
     "android-universal": {
-      "url": "https://github.com/springwarm/marknote-updates/releases/download/v0.1.75/MarkNote-0.1.75-android-universal.apk",
+      "url": "https://gitee.com/windflytop/marknote-updates/releases/download/v0.1.75/MarkNote-0.1.75-android-universal.apk",
       "label": "Android",
       "format": "apk"
     }
