@@ -1,27 +1,27 @@
 {
-  "version": "0.1.82",
-  "notes": "分类和全部笔记统一分页，每页 20 条，支持页码选择、首页与末页、边界阻止和翻页动效。分类目录、分类内笔记和全部笔记时间流统一保留搜索、排序、返回位置与选中状态。移动端列表返回时保留页码和滚动位置，小屏与大字号下底部操作区保持可用。",
-  "pub_date": "2027-01-01T02:52:30.327Z",
+  "version": "0.1.83",
+  "notes": "章节目录：桌面侧栏与窄屏选择层支持 H1、H2、H3，点击章节跳转并跟随阅读位置高亮。",
+  "pub_date": "2027-01-01T16:45:50.535Z",
   "mandatory": false,
   "rolloutPct": 100,
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzVBTWxUQ1VWMWhqVEVDV2IyVGVQdnFpTEN0eGttV3JYY3VaTm5ZOEFUa1Qzd0JsSXZQeU1WYU02bjdSYndhTmdiNEZ0cGlQZ25FYUFwYkFZSEZ1SWg4N1RtS0YyTUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzcxNzQ0CWZpbGU6TWFya05vdGUuYXBwLnRhci5negpaei9vRmszQit6dHpQaGR0anBNOHhudHMySjMxc2FlQTNKSWZGdUs2RGJSakZTMUNrTmdrSUREbE9oWlNKcyt1TC8vZW43QUtqNS9teUovYkpvbjRBUT09Cg==",
-      "url": "https://github.com/springwarm/marknote-updates/releases/download/v0.1.82/MarkNote-0.1.82-darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzVBTWxUQ1VWMXFsTVlsS25YN1VjN0doRDBnMU5xcFdqVnpRVHE5R2pzV3BvTVY2ZldCU2NzYmx2Z0VGL1hmTXdIcm4wdzZmVFZCaWM3MTRpL3dBS1UrQUVRclZOVHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODIxNzcyCWZpbGU6TWFya05vdGUuYXBwLnRhci5negpmdVBKa3dJWnFqSGRSOEpoNHl5R2VYVGw2MGcrY0N1VTN2UG1hYkQ5Q0F5ZlBSdk1wZmNjMFNJN3BGdTBMb2hWK1JUVUNJTDJteXdkTXFNYW1XbXFEZz09Cg==",
+      "url": "https://github.com/springwarm/marknote-updates/releases/download/v0.1.83/MarkNote-0.1.83-darwin-aarch64.app.tar.gz"
     },
     "android-universal": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzVBTWxUQ1VWMWhzKzZuSVZVZzRhN3RoT3VoMTBLME5aUHZWNStMMTQyaWk1eFVJVHd6UlRHUWxMWXloaVVSdlJZVGdjYWZKanN3VkVwSjNtOFVMNW9qOWVLVDVlZmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzcxODUxCWZpbGU6TWFya05vdGUtMC4xLjgyLWFuZHJvaWQtdW5pdmVyc2FsLmFwawpmcEx5eWt5NVMzN2t2MXV6UTVXNVRMWW9acis0d0lESDB3dEpRQlNmVU1sOTMzRGo5Zm56VFZGNGNPRDlScDZNUEZuMTg5WFFZeHNucEZhYkpCYWVDdz09Cg==",
-      "url": "https://gitee.com/windflytop/marknote-updates/releases/download/v0.1.82/MarkNote-0.1.82-android-universal.apk"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQzVBTWxUQ1VWMXFRU2hZMjdsN1RLRDJJcngxUzMxbW9TWFVsek1vYXRlTTczMEdPRzhiOUh2OUx1MmsvelJTWkN0dTNqNjhyeXRLTjNaQUpuR2hXS0ZFTFlvekgvZndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODIxODk5CWZpbGU6TWFya05vdGUtMC4xLjgzLWFuZHJvaWQtdW5pdmVyc2FsLmFwawpiWDFGdjByb2FlOUZhdEl2WVhxV1RZT1NIM0Z6aXJVTEVVVGxoUW55WXBuVWFpanVsZzVuU0ZVamo1OUVUMitTOVJHVWQxTW5Pa0d5MUhMUy92dEJDUT09Cg==",
+      "url": "https://gitee.com/windflytop/marknote-updates/releases/download/v0.1.83/MarkNote-0.1.83-android-universal.apk"
     }
   },
   "downloads": {
     "darwin-aarch64": {
-      "url": "https://github.com/springwarm/marknote-updates/releases/download/v0.1.82/MarkNote-0.1.82-darwin-aarch64.dmg",
+      "url": "https://github.com/springwarm/marknote-updates/releases/download/v0.1.83/MarkNote-0.1.83-darwin-aarch64.dmg",
       "label": "macOS (Apple Silicon)",
       "format": "dmg"
     },
     "android-universal": {
-      "url": "https://gitee.com/windflytop/marknote-updates/releases/download/v0.1.82/MarkNote-0.1.82-android-universal.apk",
+      "url": "https://gitee.com/windflytop/marknote-updates/releases/download/v0.1.83/MarkNote-0.1.83-android-universal.apk",
       "label": "Android",
       "format": "apk"
     }
